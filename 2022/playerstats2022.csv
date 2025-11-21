@@ -1,0 +1,528 @@
+,Player,Nation,Pos,Squad,Comp,Age,Born,MP,Starts,Min,90s,Gls,Ast,G+A,G-PK,PK,PKatt,CrdY,CrdR,Gls,Ast,G+A,G-PK,G+A-PK
+0,Gabriel Achilier,ec ECU,DF,Orense,Primera Division Ecuador,36,1985,28,28,"2,520",28.0,1,0,1,1,0,0,11,0,0.04,0.00,0.04,0.04,0.04
+1,Marcos Acosta,py PAR,DF,Orense,Primera Division Ecuador,30,1991,29,29,"2,592",28.8,2,0,2,2,0,0,3,0,0.07,0.00,0.07,0.07,0.07
+2,Ricardo Adé,ht HAI,DF,SD Aucas,Primera Division Ecuador,31,1990,25,25,"2,250",25.0,0,0,0,0,0,0,7,0,0.00,0.00,0.00,0.00,0.00
+3,Alan Aguirre,ar ARG,DF,Guayaquil City,Primera Division Ecuador,28,1993,13,7,725,8.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+4,Darío Aimar,ec ECU,DF,Barcelona,Primera Division Ecuador,27,1995,11,9,804,8.9,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00
+5,Martín Alaníz,uy URU,MF,Orense,Primera Division Ecuador,28,1993,2,2,148,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+6,Ariel Alcívar,ec ECU,MF,Deportivo Cuenca,Primera Division Ecuador,21,2001,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+7,Gustavo Alles,uy URU,FW,Gualaceo Sporting Club,Primera Division Ecuador,32,1989,22,19,"1,553",17.3,3,2,5,3,0,1,3,1,0.17,0.12,0.29,0.17,0.29
+8,Joel Almache,ec ECU,DF,Cumbayá FC,Primera Division Ecuador,23,1998,4,0,61,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+9,Jorge Almagro,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,20,2001,5,2,189,2.1,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+10,Jostin Alman,ec ECU,FW,Delfín,Primera Division Ecuador,26,1995,23,18,"1,679",18.7,4,2,6,4,0,1,2,0,0.21,0.11,0.32,0.21,0.32
+11,Jalmar Almeida,ec ECU,"MF,FW",Deportivo Cuenca,Primera Division Ecuador,23,1999,28,12,"1,087",12.1,1,2,3,1,0,0,1,0,0.08,0.17,0.25,0.08,0.25
+12,Mauricio Alonso,uy URU,"MF,FW",Mushuc Runa,Primera Division Ecuador,27,1994,30,24,"2,178",24.2,2,4,6,2,0,0,5,0,0.08,0.17,0.25,0.08,0.25
+13,Alexander Alvarado,ec ECU,"MF,FW",LDU de Quito,Primera Division Ecuador,22,1999,27,24,"2,116",23.5,10,7,17,8,2,2,7,0,0.43,0.30,0.72,0.34,0.64
+14,Lisandro Alzugaray,ar ARG,"MF,FW",Univ Católica,Primera Division Ecuador,31,1990,14,14,"1,103",12.3,5,4,9,5,0,1,1,0,0.41,0.33,0.73,0.41,0.73
+15,Gregori Anangonó,ec ECU,DF,Univ Católica,Primera Division Ecuador,23,1998,26,24,"2,111",23.5,0,1,1,0,0,0,17,1,0.00,0.04,0.04,0.00,0.04
+16,Marcos Andrés López,ec ECU,DF,LDU de Quito,Primera Division Ecuador,28,1993,17,12,997,11.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+17,Byron Angulo,ec ECU,MF,Gualaceo Sporting Club,Primera Division Ecuador,25,1996,11,4,380,4.2,1,0,1,1,0,0,1,0,0.24,0.00,0.24,0.24,0.24
+18,Cristopher Angulo,ec ECU,MF,Macará,Primera Division Ecuador,21,2000,13,7,598,6.6,1,0,1,1,0,0,2,0,0.15,0.00,0.15,0.15,0.15
+19,Cristopher Angulo,ec ECU,MF,Independiente,Primera Division Ecuador,21,2000,7,2,261,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+20,John Angulo,ec ECU,MF,Independiente,Primera Division Ecuador,21,2000,1,1,66,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+21,Julio Angulo,ec ECU,"FW,MF",Orense,Primera Division Ecuador,31,1990,24,15,"1,411",15.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+22,Marco Angulo,ec ECU,MF,Independiente,Primera Division Ecuador,19,2002,22,11,999,11.1,1,0,1,1,0,0,6,1,0.09,0.00,0.09,0.09,0.09
+23,Nilson Angulo,ec ECU,"MF,FW",LDU de Quito,Primera Division Ecuador,18,2003,13,6,650,7.2,2,1,3,2,0,0,1,1,0.28,0.14,0.42,0.28,0.42
+24,Carlos Arboleda,ec ECU,"MF,DF",Técnico Univ.,Primera Division Ecuador,31,1991,27,23,"2,023",22.5,1,3,4,1,0,0,5,1,0.04,0.13,0.18,0.04,0.18
+25,Billy Arce,ec ECU,MF,Independiente,Primera Division Ecuador,23,1998,11,7,665,7.4,1,0,1,1,0,0,2,0,0.14,0.00,0.14,0.14,0.14
+26,Jefferson Arce,ec ECU,FW,LDU de Quito,Primera Division Ecuador,21,2000,12,1,304,3.4,3,0,3,3,0,0,2,0,0.89,0.00,0.89,0.89,0.89
+27,Jefferson Arce,ec ECU,"FW,MF",Macará,Primera Division Ecuador,21,2000,12,7,611,6.8,3,0,3,3,0,0,1,1,0.44,0.00,0.44,0.44,0.44
+28,Kener Arce,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,33,1988,28,23,"2,044",22.7,0,0,0,0,0,0,13,1,0.00,0.00,0.00,0.00,0.00
+29,Luis Arce,ec ECU,MF,Macará,Primera Division Ecuador,28,1993,27,27,"2,355",26.2,2,3,5,2,0,0,10,0,0.08,0.11,0.19,0.08,0.19
+30,Roger Arias,ec ECU,"DF,MF",Guayaquil City,Primera Division Ecuador,21,2000,29,29,"2,483",27.6,0,2,2,0,0,0,7,0,0.00,0.07,0.07,0.00,0.07
+31,Diego Armas,ec ECU,"FW,MF",Técnico Univ.,Primera Division Ecuador,31,1990,15,9,869,9.7,2,1,3,1,1,1,2,0,0.21,0.10,0.31,0.10,0.21
+32,Diego Armas,ec ECU,MF,SD Aucas,Primera Division Ecuador,31,1990,7,2,295,3.3,0,1,1,0,0,0,0,0,0.00,0.31,0.31,0.00,0.31
+33,Dixon Arroyo,ec ECU,MF,CS Emelec,Primera Division Ecuador,29,1992,24,24,"2,022",22.5,1,2,3,1,0,0,12,2,0.04,0.09,0.13,0.04,0.13
+34,Jean Arroyo,ec ECU,MF,SD Aucas,Primera Division Ecuador,18,2003,5,0,37,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+35,Jonathan Arroyo,ec ECU,DF,Macará,Primera Division Ecuador,19,2002,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+36,Kevin Arroyo,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,27,1994,7,2,235,2.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+37,Adrián Arteaga,ec ECU,MF,Delfín,Primera Division Ecuador,19,2003,1,0,8,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+38,Alberto Assis,uy URU,MF,Orense,Primera Division Ecuador,28,1993,24,23,"1,906",21.2,0,0,0,0,0,0,7,2,0.00,0.00,0.00,0.00,0.00
+39,Diego Ávila,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,28,1993,14,9,765,8.5,4,0,4,4,0,0,3,0,0.47,0.00,0.47,0.47,0.47
+40,Felipe Ávila,co COL,MF,Gualaceo Sporting Club,Primera Division Ecuador,28,1994,19,15,"1,211",13.5,0,1,1,0,0,0,2,0,0.00,0.07,0.07,0.00,0.07
+41,Luis Ayala Brucil,ec ECU,"DF,MF",LDU de Quito,Primera Division Ecuador,28,1993,19,10,"1,080",12.0,0,2,2,0,0,0,1,0,0.00,0.17,0.17,0.00,0.17
+42,Bryan Ayoví,co COL,MF,Cumbayá FC,Primera Division Ecuador,23,1998,1,1,66,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+43,Jaime Ayoví,ec ECU,FW,Independiente,Primera Division Ecuador,33,1988,25,13,"1,315",14.6,3,0,3,3,0,0,4,1,0.21,0.00,0.21,0.21,0.21
+44,Junior Ayovi,ec ECU,DF,Guayaquil City,Primera Division Ecuador,20,2001,15,4,471,5.2,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+45,Wilter Ayoví,ec ECU,"MF,FW",Mushuc Runa,Primera Division Ecuador,24,1997,19,10,968,10.8,3,1,4,3,0,0,2,0,0.28,0.09,0.37,0.28,0.37
+46,Manu Balda,ec ECU,"MF,FW",Deportivo Cuenca,Primera Division Ecuador,29,1992,14,5,393,4.4,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+47,Máximo Banguera,ec ECU,GK,Delfín,Primera Division Ecuador,36,1985,23,23,"2,017",22.4,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+48,Hansel Batalla,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,24,1997,21,13,"1,064",11.8,0,4,4,0,0,0,0,0,0.00,0.34,0.34,0.00,0.34
+49,Jeremy Batioja,ec ECU,DF,SD Aucas,Primera Division Ecuador,19,2003,1,0,3,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+50,Jonathan Bauman,ar ARG,FW,Independiente,Primera Division Ecuador,30,1991,29,18,"1,635",18.2,6,3,9,3,3,4,4,0,0.33,0.17,0.50,0.17,0.33
+51,Leandro Bazán,ar ARG,FW,Cumbayá FC,Primera Division Ecuador,31,1990,9,8,529,5.9,3,0,3,2,1,1,1,0,0.51,0.00,0.51,0.34,0.34
+52,Nicolás Bazzana,ar ARG,DF,Delfín,Primera Division Ecuador,25,1996,18,11,"1,056",11.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+53,Kevin Becerra,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,26,1996,21,18,"1,628",18.1,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+54,Luis Becerra,ec ECU,DF,Delfín,Primera Division Ecuador,26,1996,2,1,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+55,Raúl Becerra,ar ARG,FW,Deportivo Cuenca,Primera Division Ecuador,34,1987,15,7,747,8.3,2,0,2,1,1,1,2,0,0.24,0.00,0.24,0.12,0.12
+56,Anthony Bedoya,ec ECU,DF,Mushuc Runa,Primera Division Ecuador,26,1996,9,8,639,7.1,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00
+57,Jonathan Betancourt,ec ECU,MF,Delfín,Primera Division Ecuador,26,1995,12,6,594,6.6,0,0,0,0,0,0,4,1,0.00,0.00,0.00,0.00,0.00
+58,Ronny Biojo Preciado,ec ECU,DF,Deportivo Cuenca,Primera Division Ecuador,22,1999,23,20,"1,802",20.0,1,0,1,1,0,0,8,2,0.05,0.00,0.05,0.05,0.05
+59,Jimmy Bolaños,ec ECU,"DF,MF",SD Aucas,Primera Division Ecuador,21,2000,8,4,338,3.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+60,Tomás Bolzicco,ar ARG,FW,Macará,Primera Division Ecuador,27,1994,11,7,655,7.3,1,0,1,1,0,0,1,0,0.14,0.00,0.14,0.14,0.14
+61,Alan Bonansea,ar ARG,FW,Mushuc Runa,Primera Division Ecuador,25,1996,3,0,65,0.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+62,Adrián Bone,ec ECU,GK,CS Emelec,Primera Division Ecuador,33,1988,3,2,187,2.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+63,Darío Bone,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,31,1990,28,13,"1,450",16.1,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+64,Ariel Borja,ec ECU,0,LDU de Quito,Primera Division Ecuador,16,2005,1,0,17,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+65,Cristian Borja,co COL,FW,Univ Católica,Primera Division Ecuador,34,1988,27,24,"1,956",21.7,9,1,10,7,2,2,1,0,0.41,0.05,0.46,0.32,0.37
+66,Vilinton Branda,ec ECU,"MF,FW",Deportivo Cuenca,Primera Division Ecuador,20,2001,20,9,838,9.3,4,2,6,4,0,0,3,0,0.43,0.21,0.64,0.43,0.64
+67,Ronald Briones,ec ECU,MF,SD Aucas,Primera Division Ecuador,21,2000,14,13,"1,054",11.7,3,0,3,3,0,0,5,0,0.26,0.00,0.26,0.26,0.26
+68,Andy Burbano,ec ECU,DF,Delfín,Primera Division Ecuador,27,1994,19,13,"1,177",13.1,1,1,2,1,0,0,4,1,0.08,0.08,0.15,0.08,0.15
+69,Robert Burbano,ec ECU,MF,Orense,Primera Division Ecuador,26,1995,15,15,"1,234",13.7,1,1,2,0,1,1,0,0,0.07,0.07,0.15,0.00,0.07
+70,Javier Burrai,ec ECU,GK,Barcelona,Primera Division Ecuador,31,1990,28,28,"2,520",28.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+71,Alejandro Cabeza,ec ECU,FW,CS Emelec,Primera Division Ecuador,24,1997,27,19,"1,717",19.1,7,4,11,7,0,0,5,0,0.37,0.21,0.58,0.37,0.58
+72,Danny Cabezas,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,29,1993,23,16,"1,149",12.8,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08
+73,Esnaider Cabezas,ec ECU,DF,Guayaquil City,Primera Division Ecuador,22,1999,25,20,"1,907",21.2,2,1,3,2,0,0,2,0,0.09,0.05,0.14,0.09,0.14
+74,Isaac Cabrera,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,21,2000,6,0,89,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+75,Gianni Cagua,ec ECU,MF,Delfín,Primera Division Ecuador,21,2000,3,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+76,Beder Caicedo,ec ECU,DF,Independiente,Primera Division Ecuador,29,1992,7,2,204,2.3,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+77,Bryan Caicedo,ec ECU,DF,Univ Católica,Primera Division Ecuador,21,2000,15,10,933,10.4,0,0,0,0,0,0,7,2,0.00,0.00,0.00,0.00,0.00
+78,Edison Caicedo,ec ECU,MF,SD Aucas,Primera Division Ecuador,31,1990,24,14,"1,322",14.7,0,1,1,0,0,0,6,0,0.00,0.07,0.07,0.00,0.07
+79,Flavio Caicedo,ec ECU,MF,Guayaquil City,Primera Division Ecuador,33,1988,4,1,170,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+80,Flavio Caicedo,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,33,1988,7,4,340,3.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+81,José Caicedo,ec ECU,MF,Macará,Primera Division Ecuador,22,1999,23,19,"1,505",16.7,1,1,2,1,0,0,8,0,0.06,0.06,0.12,0.06,0.12
+82,Luis Caicedo,ec ECU,DF,Delfín,Primera Division Ecuador,24,1997,26,25,"2,233",24.8,2,0,2,2,0,1,8,1,0.08,0.00,0.08,0.08,0.08
+83,Luis Caicedo Medina,ec ECU,DF,LDU de Quito,Primera Division Ecuador,29,1992,15,11,916,10.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+84,Romario Caicedo,ec ECU,DF,CS Emelec,Primera Division Ecuador,31,1990,30,26,"2,315",25.7,1,2,3,1,0,0,3,0,0.04,0.08,0.12,0.04,0.12
+85,Walberto Caicedo,ec ECU,FW,Club 9 de Octubre,Primera Division Ecuador,29,1992,24,11,927,10.3,1,0,1,1,0,0,0,0,0.10,0.00,0.10,0.10,0.10
+86,Richard Calderón,ec ECU,MF,Orense,Primera Division Ecuador,28,1993,25,22,"1,695",18.8,4,6,10,4,0,1,8,0,0.21,0.32,0.53,0.21,0.53
+87,Armando Calle,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,21,2001,1,0,24,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+88,Andrés Campas,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,29,1992,4,4,315,3.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+89,Luis Cangá,ec ECU,DF,SD Aucas,Primera Division Ecuador,26,1995,13,13,"1,105",12.3,2,0,2,1,1,1,4,0,0.16,0.00,0.16,0.08,0.08
+90,Márcos Cangá,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,33,1988,13,11,913,10.1,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+91,Luis Cano,ec ECU,"MF,FW",SD Aucas,Primera Division Ecuador,22,1999,26,21,"1,675",18.6,5,2,7,4,1,1,4,1,0.27,0.11,0.38,0.21,0.32
+92,Gustavo Canto,ar ARG,DF,CS Emelec,Primera Division Ecuador,27,1994,5,3,330,3.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+93,Mateo Carabajal,ar ARG,DF,Independiente,Primera Division Ecuador,24,1997,25,23,"1,877",20.9,0,1,1,0,0,0,8,1,0.00,0.05,0.05,0.00,0.05
+94,Bryan Carabalí,ec ECU,"MF,DF",CS Emelec,Primera Division Ecuador,24,1997,27,24,"1,996",22.2,1,1,2,1,0,0,5,0,0.05,0.05,0.09,0.05,0.09
+95,Darley Carabalí,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,23,1998,14,4,507,5.6,1,0,1,1,0,0,3,1,0.18,0.00,0.18,0.18,0.18
+96,Duffar Carabalí,0,FW,Técnico Univ.,Primera Division Ecuador,0,0,2,0,79,0.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+97,Franklin Carabalí,ec ECU,DF,Mushuc Runa,Primera Division Ecuador,25,1996,15,14,"1,203",13.4,1,1,2,1,0,0,10,1,0.07,0.07,0.15,0.07,0.15
+98,José Carabalí,ec ECU,"FW,DF",Univ Católica,Primera Division Ecuador,24,1997,16,7,686,7.6,0,2,2,0,0,0,1,0,0.00,0.26,0.26,0.00,0.26
+99,Víctor Carabalí,ec ECU,DF,Barcelona,Primera Division Ecuador,20,2002,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+100,Édison Carcelén,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,29,1992,23,19,"1,730",19.2,2,0,2,2,0,0,9,0,0.10,0.00,0.10,0.10,0.10
+101,Michael Carcelen,ec ECU,MF,Barcelona,Primera Division Ecuador,24,1997,22,12,"1,113",12.4,3,1,4,2,1,1,6,2,0.24,0.08,0.32,0.16,0.24
+102,José Cárdenas,ec ECU,GK,Univ Católica,Primera Division Ecuador,27,1995,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+103,Omar Cárdenas,ec ECU,GK,Cumbayá FC,Primera Division Ecuador,22,1999,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+104,Alex Carerra,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,21,2000,5,4,316,3.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+105,Jean Carlos Blanco,co COL,FW,Técnico Univ.,Primera Division Ecuador,29,1992,22,18,"1,526",17.0,5,1,6,5,0,0,9,0,0.29,0.06,0.35,0.29,0.35
+106,Juan Carlos Paredes,ec ECU,DF,Cumbayá FC,Primera Division Ecuador,34,1987,26,21,"1,993",22.1,1,0,1,1,0,0,1,0,0.05,0.00,0.05,0.05,0.05
+107,Jean Carlos Peña,ec ECU,DF,Macará,Primera Division Ecuador,23,1998,22,22,"1,970",21.9,1,0,1,1,0,0,6,0,0.05,0.00,0.05,0.05,0.05
+108,Marco Carrasco,ec ECU,DF,Univ Católica,Primera Division Ecuador,29,1993,7,6,486,5.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+109,Jean Carrión,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,20,2001,1,0,30,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+110,Byron Castillo,ec ECU,DF,Barcelona,Primera Division Ecuador,23,1998,12,10,831,9.2,0,1,1,0,0,0,5,0,0.00,0.11,0.11,0.00,0.11
+111,Erick Castillo,ec ECU,"MF,FW",Barcelona,Primera Division Ecuador,26,1995,18,8,807,9.0,1,2,3,1,0,0,2,0,0.11,0.22,0.33,0.11,0.33
+112,Jair Catuy,pa PAN,FW,Técnico Univ.,Primera Division Ecuador,30,1992,3,1,146,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+113,Álvaro Cazula,ar ARG,DF,Macará,Primera Division Ecuador,25,1996,26,24,"2,176",24.2,1,0,1,1,0,0,11,1,0.04,0.00,0.04,0.04,0.04
+114,Renato César,uy URU,"MF,FW",Guayaquil City,Primera Division Ecuador,28,1993,29,28,"2,173",24.1,8,4,12,8,0,0,4,0,0.33,0.17,0.50,0.33,0.50
+115,Éder Cetre,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,27,1994,10,6,465,5.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+116,José Cevallos Enríquez,ec ECU,MF,CS Emelec,Primera Division Ecuador,27,1995,25,18,"1,565",17.4,6,3,9,4,2,2,4,0,0.35,0.17,0.52,0.23,0.40
+117,Willian Cevallos,ec ECU,MF,Univ Católica,Primera Division Ecuador,31,1990,26,21,"1,592",17.7,4,5,9,4,0,0,8,0,0.23,0.28,0.51,0.23,0.51
+118,Jean Chalá,ec ECU,FW,Univ Católica,Primera Division Ecuador,18,2003,1,0,11,0.1,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00
+119,Jeison Chala,ec ECU,"MF,FW",CS Emelec,Primera Division Ecuador,27,1994,22,9,934,10.4,0,1,1,0,0,0,0,0,0.00,0.10,0.10,0.00,0.10
+120,Walter Chalá,ec ECU,"FW,MF",Univ Católica,Primera Division Ecuador,29,1992,17,7,729,8.1,1,3,4,1,0,0,0,0,0.12,0.37,0.49,0.12,0.49
+121,Tommy Chamba,ec ECU,MF,Orense,Primera Division Ecuador,17,2004,2,0,20,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+122,Ronald Champang,ec ECU,"FW,MF",Macará,Primera Division Ecuador,27,1994,18,6,686,7.6,2,0,2,2,0,0,3,0,0.26,0.00,0.26,0.26,0.26
+123,Hector Chávez,ec ECU,MF,Técnico Univ.,Primera Division Ecuador,24,1997,4,1,95,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+124,Jhoanner Chávez,ec ECU,"DF,MF",Independiente,Primera Division Ecuador,19,2002,21,13,"1,245",13.8,3,1,4,2,1,1,4,1,0.22,0.07,0.29,0.14,0.22
+125,Johan Chávez,ec ECU,MF,Macará,Primera Division Ecuador,24,1997,2,0,32,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+126,Johao Chávez,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,22,1999,6,3,260,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+127,Walter Chávez,ec ECU,GK,Técnico Univ.,Primera Division Ecuador,27,1994,29,29,"2,610",29.0,0,0,0,0,0,0,5,0,0.00,0.00,0.00,0.00,0.00
+128,Andrés Chicaiza,ec ECU,MF,Delfín,Primera Division Ecuador,29,1992,27,21,"1,926",21.4,6,4,10,2,4,4,7,1,0.28,0.19,0.47,0.09,0.28
+129,Jhon Cifuente,ec ECU,FW,Delfín,Primera Division Ecuador,29,1992,12,8,637,7.1,4,2,6,3,1,1,1,1,0.57,0.28,0.85,0.42,0.71
+130,Jhon Cifuente,ec ECU,FW,Barcelona,Primera Division Ecuador,29,1992,14,14,"1,148",12.8,7,1,8,7,0,0,3,0,0.55,0.08,0.63,0.55,0.63
+131,Pablo Cifuentes,ec ECU,DF,Cumbayá FC,Primera Division Ecuador,33,1988,23,19,"1,731",19.2,0,0,0,0,0,0,5,2,0.00,0.00,0.00,0.00,0.00
+132,Ayrton Cisneros,ec ECU,DF,Delfín,Primera Division Ecuador,24,1997,2,2,151,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+133,Ayrton Cisneros,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,24,1997,6,6,540,6.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+134,Lucas Colitto,ar ARG,"MF,FW",Deportivo Cuenca,Primera Division Ecuador,27,1994,28,27,"2,337",26.0,1,3,4,0,1,1,4,0,0.04,0.12,0.15,0.00,0.12
+135,Adrián Colombino,uy URU,MF,Mushuc Runa,Primera Division Ecuador,28,1993,12,6,645,7.2,1,0,1,1,0,0,4,0,0.14,0.00,0.14,0.14,0.14
+136,Fernando Coniglio,ar ARG,"MF,FW",Delfín,Primera Division Ecuador,30,1991,10,2,330,3.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+137,Luis Cordova,ec ECU,DF,Deportivo Cuenca,Primera Division Ecuador,19,2003,2,0,25,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+138,Gabriel Corozo,ec ECU,"DF,FW",Orense,Primera Division Ecuador,27,1995,19,8,817,9.1,0,1,1,0,0,0,4,0,0.00,0.11,0.11,0.00,0.11
+139,Galo Corozo,ec ECU,DF,Orense,Primera Division Ecuador,31,1990,7,5,366,4.1,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00
+140,Janner Corozo,ec ECU,MF,Delfín,Primera Division Ecuador,26,1995,15,14,"1,253",13.9,4,1,5,4,0,0,1,0,0.29,0.07,0.36,0.29,0.36
+141,Moisés Corozo,ec ECU,DF,LDU de Quito,Primera Division Ecuador,29,1992,13,12,"1,113",12.4,0,0,0,0,0,0,4,1,0.00,0.00,0.00,0.00,0.00
+142,Gabriel Cortez,ec ECU,MF,Barcelona,Primera Division Ecuador,26,1995,8,6,513,5.7,7,1,8,6,1,1,3,0,1.23,0.18,1.40,1.05,1.23
+143,Gabriel Cortez,ec ECU,"MF,FW",Club 9 de Octubre,Primera Division Ecuador,26,1995,14,11,"1,058",11.8,5,2,7,0,5,5,3,0,0.43,0.17,0.60,0.00,0.17
+144,Gustavo Cortez,ec ECU,DF,Univ Católica,Primera Division Ecuador,24,1997,4,3,239,2.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+145,Christian Cruz,ec ECU,DF,LDU de Quito,Primera Division Ecuador,29,1992,14,12,939,10.4,0,2,2,0,0,0,3,0,0.00,0.19,0.19,0.00,0.19
+146,Carlos Cuero,ec ECU,"DF,MF",SD Aucas,Primera Division Ecuador,25,1996,25,24,"2,018",22.4,2,3,5,2,0,0,7,1,0.09,0.13,0.22,0.09,0.22
+147,Christian Cuero,ec ECU,"FW,MF",Técnico Univ.,Primera Division Ecuador,32,1989,12,10,783,8.7,1,1,2,1,0,0,3,0,0.11,0.11,0.23,0.11,0.23
+148,Darwin Cuero,ec ECU,GK,Univ Católica,Primera Division Ecuador,27,1994,28,28,"2,520",28.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+149,Josué Cuero,ec ECU,"DF,MF",Delfín,Primera Division Ecuador,20,2001,12,8,689,7.7,0,1,1,0,0,0,1,0,0.00,0.13,0.13,0.00,0.13
+150,Mauro Da Luz,uy URU,"MF,FW",Club 9 de Octubre,Primera Division Ecuador,27,1994,21,13,"1,196",13.3,2,1,3,2,0,0,4,1,0.15,0.08,0.23,0.15,0.23
+151,Bryan De Jesús,ec ECU,MF,LDU de Quito,Primera Division Ecuador,26,1995,3,0,18,0.2,1,0,1,1,0,0,0,0,5.00,0.00,5.00,5.00,5.00
+152,Bagner Delgado,ec ECU,"MF,FW",Mushuc Runa,Primera Division Ecuador,26,1995,22,16,"1,412",15.7,4,2,6,4,0,0,2,0,0.25,0.13,0.38,0.25,0.38
+153,Charlie Delgado,ec ECU,MF,Barcelona,Primera Division Ecuador,18,2003,3,0,39,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+154,Emerson Delgado,ec ECU,MF,Macará,Primera Division Ecuador,21,2000,1,0,21,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+155,Emerson Delgado,ec ECU,"MF,FW",Cumbayá FC,Primera Division Ecuador,21,2000,11,6,536,6.0,0,1,1,0,0,0,2,1,0.00,0.17,0.17,0.00,0.17
+156,Damián Díaz,ec ECU,"MF,FW",Barcelona,Primera Division Ecuador,35,1986,16,10,"1,012",11.2,5,3,8,0,5,5,6,0,0.44,0.27,0.71,0.00,0.27
+157,Energio Díaz,ec ECU,FW,Barcelona,Primera Division Ecuador,19,2003,2,1,83,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+158,Ismael Díaz,pa PAN,"FW,MF",Univ Católica,Primera Division Ecuador,24,1997,26,20,"1,906",21.2,13,7,20,13,0,1,3,0,0.61,0.33,0.94,0.61,0.94
+159,Lautaro Díaz,ar ARG,FW,Independiente,Primera Division Ecuador,23,1998,11,7,613,6.8,0,2,2,0,0,0,0,0,0.00,0.29,0.29,0.00,0.29
+160,Melvin Díaz,ec ECU,"MF,DF",Cumbayá FC,Primera Division Ecuador,20,2001,21,17,"1,609",17.9,1,2,3,1,0,0,3,0,0.06,0.11,0.17,0.06,0.17
+161,Juan Diego Rojas,ec ECU,MF,Delfín,Primera Division Ecuador,29,1992,27,24,"1,810",20.1,2,2,4,2,0,0,1,0,0.10,0.10,0.20,0.10,0.20
+162,Alexander Domínguez,ec ECU,GK,LDU de Quito,Primera Division Ecuador,34,1987,10,10,900,10.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+163,Jeison Domínguez,ec ECU,DF,Delfín,Primera Division Ecuador,26,1995,7,6,561,6.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+164,Tobías Donsanti,ar ARG,"FW,MF",Cumbayá FC,Primera Division Ecuador,21,2000,12,10,758,8.4,2,1,3,1,1,1,4,1,0.24,0.12,0.36,0.12,0.24
+165,Andrew Draper,ec ECU,"MF,FW",Univ Católica,Primera Division Ecuador,20,2001,8,2,156,1.7,0,1,1,0,0,0,0,0,0.00,0.58,0.58,0.00,0.58
+166,Andrés Duarte,py PAR,DF,Macará,Primera Division Ecuador,26,1996,10,10,900,10.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+167,Bruno Duarte,ar ARG,DF,Deportivo Cuenca,Primera Division Ecuador,27,1994,27,26,"2,311",25.7,2,0,2,2,0,0,9,1,0.08,0.00,0.08,0.08,0.08
+168,Cristhian Efrain García,ec ECU,DF,Delfín,Primera Division Ecuador,19,2002,17,15,"1,185",13.2,0,0,0,0,0,0,4,1,0.00,0.00,0.00,0.00,0.00
+169,Ezequiel Emanuele,ec ECU,MF,Barcelona,Primera Division Ecuador,18,2003,1,0,20,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+170,Leandro Emmanuel Martínez,ar ARG,MF,Barcelona,Primera Division Ecuador,27,1994,15,11,"1,054",11.7,1,1,2,0,1,1,4,0,0.09,0.09,0.17,0.00,0.09
+171,Christian Enrique Cepeda,ar ARG,DF,Cumbayá FC,Primera Division Ecuador,30,1991,15,11,"1,038",11.5,2,0,2,2,0,0,3,0,0.17,0.00,0.17,0.17,0.17
+172,Dubar Enríquez,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,29,1992,9,8,729,8.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+173,Telmo Eras,ec ECU,GK,Gualaceo Sporting Club,Primera Division Ecuador,22,1999,10,10,889,9.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+174,Jardel Erazo,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,20,2001,5,1,166,1.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+175,Rubén Escobar,py PAR,GK,Club 9 de Octubre,Primera Division Ecuador,30,1991,9,9,764,8.5,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00
+176,Carlos Espinoza,ec ECU,GK,Macará,Primera Division Ecuador,33,1988,6,5,520,5.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+177,Joseph Espinoza,ec ECU,MF,LDU de Quito,Primera Division Ecuador,21,2000,14,7,602,6.7,0,0,0,0,0,0,4,1,0.00,0.00,0.00,0.00,0.00
+178,Carlos Estacio,ec ECU,MF,Mushuc Runa,Primera Division Ecuador,24,1997,26,22,"1,664",18.5,0,0,0,0,0,0,5,0,0.00,0.00,0.00,0.00,0.00
+179,Gorman Estacio,ec ECU,DF,Mushuc Runa,Primera Division Ecuador,24,1997,3,1,181,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+180,Ely Esterilla,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,28,1993,2,1,46,0.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+181,Luis Estupiñán,ec ECU,"FW,MF",Técnico Univ.,Primera Division Ecuador,22,1999,27,24,"1,909",21.2,5,6,11,5,0,0,5,2,0.24,0.28,0.52,0.24,0.52
+182,Gonzalo Falcón,uy URU,GK,LDU de Quito,Primera Division Ecuador,25,1996,15,15,"1,350",15.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+183,Juan Falconí,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,27,1994,6,0,51,0.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+184,Caín Fara,ar ARG,DF,SD Aucas,Primera Division Ecuador,27,1994,19,10,956,10.6,0,0,0,0,0,0,6,1,0.00,0.00,0.00,0.00,0.00
+185,Lorenzo Faravelli,ar ARG,MF,Independiente,Primera Division Ecuador,28,1993,22,17,"1,523",16.9,5,0,5,5,0,0,13,1,0.30,0.00,0.30,0.30,0.30
+186,Richard Farías,ec ECU,"DF,MF",Gualaceo Sporting Club,Primera Division Ecuador,27,1995,27,25,"2,138",23.8,1,2,3,1,0,0,3,0,0.04,0.08,0.13,0.04,0.13
+187,Carlos Feraud,ec ECU,MF,Mushuc Runa,Primera Division Ecuador,31,1990,17,10,946,10.5,1,3,4,1,0,0,2,0,0.10,0.29,0.38,0.10,0.38
+188,Matías Fernández Cordero,cl CHI,"DF,MF",Independiente,Primera Division Ecuador,26,1995,12,10,877,9.7,1,1,2,1,0,0,0,0,0.10,0.10,0.21,0.10,0.21
+189,Wiston Fernández,uy URU,MF,Delfín,Primera Division Ecuador,24,1998,25,12,"1,178",13.1,1,1,2,1,0,0,4,0,0.08,0.08,0.15,0.08,0.15
+190,Allan Fiallos,ec ECU,MF,Barcelona,Primera Division Ecuador,17,2004,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+191,Víctor Figueroa,ar ARG,"MF,FW",SD Aucas,Primera Division Ecuador,38,1983,27,23,"2,086",23.2,5,4,9,5,0,1,8,1,0.22,0.17,0.39,0.22,0.39
+192,Nixon Folleco,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,27,1994,2,1,112,1.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+193,Damián Frascarelli,uy URU,GK,SD Aucas,Primera Division Ecuador,36,1985,19,18,"1,640",18.2,0,0,0,0,0,0,6,0,0.00,0.00,0.00,0.00,0.00
+194,Francisco Fydriszewski,ar ARG,FW,SD Aucas,Primera Division Ecuador,28,1993,24,20,"1,747",19.4,15,3,18,10,5,5,6,2,0.77,0.15,0.93,0.52,0.67
+195,Adrián Gabbarini,ar ARG,GK,LDU de Quito,Primera Division Ecuador,36,1985,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+196,José Gabriel Cevallos,ec ECU,GK,Guayaquil City,Primera Division Ecuador,23,1998,2,1,91,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+197,Fernando Gaibor,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,30,1991,29,17,"1,517",16.9,5,0,5,4,1,1,4,0,0.30,0.00,0.30,0.24,0.24
+198,Hernán Galíndez,ec ECU,GK,SD Aucas,Primera Division Ecuador,34,1987,11,11,969,10.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+199,Lucas Gamba,ar ARG,"FW,MF",LDU de Quito,Primera Division Ecuador,34,1987,12,0,245,2.7,0,1,1,0,0,0,0,0,0.00,0.37,0.37,0.00,0.37
+200,Carlos Garcés,ec ECU,FW,Barcelona,Primera Division Ecuador,31,1990,14,5,565,6.3,1,0,1,1,0,0,1,0,0.16,0.00,0.16,0.16,0.16
+201,Carlos Garcés,ec ECU,FW,Club 9 de Octubre,Primera Division Ecuador,31,1990,12,8,690,7.7,2,0,2,1,1,1,3,0,0.26,0.00,0.26,0.13,0.13
+202,Roberto Garcés,ec ECU,MF,CS Emelec,Primera Division Ecuador,28,1993,21,9,959,10.7,0,1,1,0,0,0,7,0,0.00,0.09,0.09,0.00,0.09
+203,Ariel García,ec ECU,DF,SD Aucas,Primera Division Ecuador,21,2000,4,2,228,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+204,Agustín García Basso,ar ARG,DF,Deportivo Cuenca,Primera Division Ecuador,29,1992,22,22,"1,934",21.5,2,1,3,2,0,0,7,3,0.09,0.05,0.14,0.09,0.14
+205,Diego García,uy URU,"MF,FW",CS Emelec,Primera Division Ecuador,25,1996,13,13,"1,023",11.4,1,2,3,1,0,0,3,0,0.09,0.18,0.26,0.09,0.26
+206,Jean García,ec ECU,MF,Delfín,Primera Division Ecuador,21,2000,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+207,Jordan Gaspar Estrada,ec ECU,MF,LDU de Quito,Primera Division Ecuador,26,1995,2,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+208,Tomson Geraldy Minda,ec ECU,FW,Univ Católica,Primera Division Ecuador,21,2000,4,1,89,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+209,Santiago Giordana,ar ARG,FW,Mushuc Runa,Primera Division Ecuador,26,1995,28,23,"2,031",22.6,11,3,14,9,2,3,6,0,0.49,0.13,0.62,0.40,0.53
+210,Jesi Godoy,ec ECU,MF,Deportivo Cuenca,Primera Division Ecuador,29,1992,16,4,485,5.4,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+211,Wilmer Godoy,ec ECU,MF,Orense,Primera Division Ecuador,28,1993,22,4,536,6.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+212,Paul Gómez,ec ECU,"FW,MF",Gualaceo Sporting Club,Primera Division Ecuador,28,1993,20,6,561,6.2,0,1,1,0,0,0,1,0,0.00,0.16,0.16,0.00,0.16
+213,Jorge Góngora,ec ECU,MF,Gualaceo Sporting Club,Primera Division Ecuador,29,1992,29,29,"2,555",28.4,1,2,3,1,0,2,12,1,0.04,0.07,0.11,0.04,0.11
+214,Ángel González,ar ARG,"MF,FW",LDU de Quito,Primera Division Ecuador,27,1994,9,7,466,5.2,1,0,1,1,0,0,2,0,0.19,0.00,0.19,0.19,0.19
+215,Carlos González,0,FW,Gualaceo Sporting Club,Primera Division Ecuador,0,0,4,0,64,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+216,Gonzalo González,uy URU,MF,Delfín,Primera Division Ecuador,28,1993,28,27,"2,198",24.4,0,1,1,0,0,0,5,0,0.00,0.04,0.04,0.00,0.04
+217,Jonathan González,ec ECU,"MF,DF",Mushuc Runa,Primera Division Ecuador,26,1995,21,15,"1,383",15.4,0,2,2,0,0,0,6,0,0.00,0.13,0.13,0.00,0.13
+218,Sebastían González,ec ECU,MF,LDU de Quito,Primera Division Ecuador,18,2003,19,15,"1,253",13.9,2,2,4,2,0,0,1,0,0.14,0.14,0.29,0.14,0.29
+219,Gerardo Gordillo,gt GUA,DF,Gualaceo Sporting Club,Primera Division Ecuador,27,1994,14,14,"1,260",14.0,0,1,1,0,0,0,4,0,0.00,0.07,0.07,0.00,0.07
+220,Ángel Gracia,ec ECU,DF,CS Emelec,Primera Division Ecuador,32,1989,13,4,545,6.1,0,1,1,0,0,0,4,0,0.00,0.17,0.17,0.00,0.17
+221,Marlon Gruezo,ec ECU,DF,Guayaquil City,Primera Division Ecuador,25,1996,1,0,40,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+222,Franklin Guerra,ec ECU,DF,LDU de Quito,Primera Division Ecuador,29,1992,24,20,"1,935",21.5,1,1,2,1,0,0,6,1,0.05,0.05,0.09,0.05,0.09
+223,Raúl Guerrón,ec ECU,DF,Deportivo Cuenca,Primera Division Ecuador,18,2003,2,1,97,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+224,Eddie Guevara,ec ECU,DF,CS Emelec,Primera Division Ecuador,31,1990,21,20,"1,744",19.4,2,0,2,2,0,0,4,0,0.10,0.00,0.10,0.10,0.10
+225,Luis Gustavino,ec ECU,"DF,MF",Cumbayá FC,Primera Division Ecuador,22,1999,13,12,"1,015",11.3,1,0,1,1,0,0,4,0,0.09,0.00,0.09,0.09,0.09
+226,Tony Gutiérrez,co COL,FW,Técnico Univ.,Primera Division Ecuador,27,1994,3,0,42,0.5,1,0,1,1,0,0,0,0,2.14,0.00,2.14,2.14,2.14
+227,Ariel Hall,ec ECU,MF,Técnico Univ.,Primera Division Ecuador,21,2000,1,0,23,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+228,Brian Heras,ec ECU,GK,LDU de Quito,Primera Division Ecuador,26,1995,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+229,Bryan Hernández,ec ECU,DF,Macará,Primera Division Ecuador,23,1998,13,12,"1,011",11.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+230,Edison Hernández,ec ECU,"MF,DF",Cumbayá FC,Primera Division Ecuador,23,1998,9,3,261,2.9,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+231,Henry Hernández,sv SLV,GK,Cumbayá FC,Primera Division Ecuador,37,1985,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+232,Manuel Hernández,ec ECU,"DF,MF",Macará,Primera Division Ecuador,25,1996,27,26,"2,260",25.1,0,2,2,0,0,0,9,0,0.00,0.08,0.08,0.00,0.08
+233,Orlando Herrera,ec ECU,MF,Independiente,Primera Division Ecuador,18,2004,2,1,69,0.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+234,Fernando Hidalgo,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,36,1985,10,9,787,8.7,1,0,1,1,0,0,4,1,0.11,0.00,0.11,0.11,0.11
+235,Isidoro Hinestroza,pa PAN,FW,Técnico Univ.,Primera Division Ecuador,24,1997,3,2,122,1.4,0,1,1,0,0,0,0,0,0.00,0.74,0.74,0.00,0.74
+236,Walter Hinostroza,ec ECU,GK,Gualaceo Sporting Club,Primera Division Ecuador,33,1988,17,17,"1,461",16.2,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+237,Michael Hoyos,ar ARG,"FW,MF",LDU de Quito,Primera Division Ecuador,30,1991,26,16,"1,548",17.2,8,4,12,7,1,1,4,0,0.47,0.23,0.70,0.41,0.64
+238,José Hurtado Cuero,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,29,1992,7,3,347,3.9,0,0,0,0,0,0,4,1,0.00,0.00,0.00,0.00,0.00
+239,Rodrigo Iñaki Melo,ar ARG,MF,Deportivo Cuenca,Primera Division Ecuador,26,1995,28,28,"2,516",28.0,1,0,1,1,0,0,8,0,0.04,0.00,0.04,0.04,0.04
+240,John Jairo Jiménez,ec ECU,DF,Guayaquil City,Primera Division Ecuador,26,1995,29,27,"2,342",26.0,0,1,1,0,0,0,4,1,0.00,0.04,0.04,0.00,0.04
+241,Marcelo Jaramillo,ec ECU,DF,Macará,Primera Division Ecuador,20,2001,1,1,56,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+242,Oscar Jaramillo,ec ECU,MF,Mushuc Runa,Primera Division Ecuador,23,1998,2,0,29,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+243,Juan Jiménez,co COL,MF,Técnico Univ.,Primera Division Ecuador,27,1994,25,19,"1,603",17.8,0,0,0,0,0,0,9,2,0.00,0.00,0.00,0.00,0.00
+244,Ulises Jimenez,ec ECU,FW,Orense,Primera Division Ecuador,19,2002,1,0,7,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+245,Julio Joao Ortíz,ec ECU,MF,LDU de Quito,Primera Division Ecuador,25,1996,13,10,859,9.5,0,1,1,0,0,0,0,0,0.00,0.10,0.10,0.00,0.10
+246,Julio Joao Ortíz,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,25,1996,13,8,787,8.7,1,1,2,1,0,0,1,1,0.11,0.11,0.23,0.11,0.23
+247,Ronaldo Johnson,ec ECU,DF,Macará,Primera Division Ecuador,26,1995,7,3,325,3.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+248,Joao Joshimar Rojas,ec ECU,"MF,FW",CS Emelec,Primera Division Ecuador,24,1997,9,8,663,7.4,0,2,2,0,0,0,3,0,0.00,0.27,0.27,0.00,0.27
+249,Jhojan Julio,ec ECU,MF,LDU de Quito,Primera Division Ecuador,23,1998,5,4,327,3.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+250,Kléber,br BRA,"DF,MF",Guayaquil City,Primera Division Ecuador,23,1998,26,26,"2,177",24.2,4,4,8,4,0,0,4,2,0.17,0.17,0.33,0.17,0.33
+251,Jacobo Kouffati,ve VEN,"MF,FW",Orense,Primera Division Ecuador,28,1993,23,14,"1,126",12.5,2,0,2,1,1,2,2,1,0.16,0.00,0.16,0.08,0.08
+252,Erick Ladines,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,19,2002,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+253,Johan Lara,ec ECU,GK,SD Aucas,Primera Division Ecuador,22,1999,2,1,91,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+254,Washington Lastra,ec ECU,MF,Técnico Univ.,Primera Division Ecuador,21,2000,2,0,78,0.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+255,Edgar Lastre,ec ECU,MF,CS Emelec,Primera Division Ecuador,22,1999,13,1,257,2.9,1,1,2,1,0,0,1,0,0.35,0.35,0.70,0.35,0.70
+256,Anibal Leguizamón,ar ARG,DF,CS Emelec,Primera Division Ecuador,30,1992,18,18,"1,519",16.9,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+257,Leonai,br BRA,MF,Barcelona,Primera Division Ecuador,26,1995,15,13,"1,056",11.7,1,0,1,1,0,0,2,0,0.09,0.00,0.09,0.09,0.09
+258,Hernán Lino,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,24,1997,8,4,398,4.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+259,Cristian Llama,ar ARG,MF,Mushuc Runa,Primera Division Ecuador,35,1986,6,3,268,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+260,Layan Loor,ec ECU,DF,Univ Católica,Primera Division Ecuador,20,2001,28,25,"2,208",24.5,2,3,5,2,0,0,0,0,0.08,0.12,0.20,0.08,0.20
+261,Joan López,ec ECU,GK,Independiente,Primera Division Ecuador,20,2002,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+262,Sergio López,ar ARG,"MF,FW",SD Aucas,Primera Division Ecuador,33,1989,17,8,871,9.7,0,4,4,0,0,0,9,1,0.00,0.41,0.41,0.00,0.41
+263,Manuel Lucas,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,28,1993,18,16,"1,531",17.0,1,0,1,1,0,0,7,1,0.06,0.00,0.06,0.06,0.06
+264,Daniel Lucero,ar ARG,FW,Macará,Primera Division Ecuador,19,2002,3,1,86,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+265,Juan Luis Anangonó,ec ECU,FW,LDU de Quito,Primera Division Ecuador,32,1989,14,5,538,6.0,3,1,4,3,0,0,1,0,0.50,0.17,0.67,0.50,0.67
+266,José Luis Cazares,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,30,1991,25,21,"1,814",20.2,1,1,2,1,0,0,4,0,0.05,0.05,0.10,0.05,0.10
+267,Danny Luna,ec ECU,"FW,MF",LDU de Quito,Primera Division Ecuador,30,1991,13,7,632,7.0,1,1,2,1,0,0,0,0,0.14,0.14,0.28,0.14,0.28
+268,Danny Luna,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,30,1991,15,13,"1,191",13.2,7,1,8,5,2,5,3,0,0.53,0.08,0.60,0.38,0.45
+269,Roberto Luzárraga,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,30,1991,7,6,420,4.7,0,1,1,0,0,0,2,0,0.00,0.21,0.21,0.00,0.21
+270,Juan Macías,ec ECU,MF,LDU de Quito,Primera Division Ecuador,17,2005,3,1,92,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+271,Pablo Mancilla,ec ECU,DF,Macará,Primera Division Ecuador,29,1992,15,10,959,10.7,1,1,2,1,0,0,3,0,0.09,0.09,0.19,0.09,0.19
+272,Lucas Mancinelli,ar ARG,"FW,MF",Deportivo Cuenca,Primera Division Ecuador,32,1989,27,22,"1,897",21.1,9,0,9,6,3,3,1,0,0.43,0.00,0.43,0.28,0.28
+273,Juan Manuel Tévez,ar ARG,FW,SD Aucas,Primera Division Ecuador,34,1987,26,5,720,8.0,7,3,10,7,0,0,0,0,0.87,0.37,1.25,0.87,1.25
+274,Gabriel Marques,br BRA,"DF,MF",Guayaquil City,Primera Division Ecuador,33,1988,19,10,923,10.3,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+275,Facundo Martínez,ar ARG,MF,Univ Católica,Primera Division Ecuador,36,1985,28,25,"2,158",24.0,2,4,6,2,0,0,8,0,0.08,0.17,0.25,0.08,0.25
+276,Fidel Martínez,ec ECU,"MF,FW",Barcelona,Primera Division Ecuador,31,1990,13,13,934,10.4,5,1,6,5,0,1,4,0,0.48,0.10,0.58,0.48,0.58
+277,Gonzalo Mastriani,uy URU,FW,Barcelona,Primera Division Ecuador,28,1993,16,9,899,10.0,7,0,7,5,2,2,1,0,0.70,0.00,0.70,0.50,0.50
+278,Liam McCabe,ec ECU,MF,Deportivo Cuenca,Primera Division Ecuador,22,1999,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+279,Carlos Medina,ec ECU,DF,Guayaquil City,Primera Division Ecuador,20,2001,1,0,24,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+280,Jhon Medina,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,22,1999,11,7,599,6.7,0,1,1,0,0,0,3,0,0.00,0.15,0.15,0.00,0.15
+281,John Medina,ec ECU,MF,Gualaceo Sporting Club,Primera Division Ecuador,29,1992,22,11,"1,049",11.7,0,0,0,0,0,0,7,1,0.00,0.00,0.00,0.00,0.00
+282,Juan Medina,ec ECU,FW,Cumbayá FC,Primera Division Ecuador,25,1996,1,0,3,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+283,Yaimar Medina,ec ECU,MF,Independiente,Primera Division Ecuador,17,2004,5,0,104,1.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+284,Marlon Medranda,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,22,1999,10,8,687,7.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+285,Marlon Medranda,ec ECU,DF,Orense,Primera Division Ecuador,22,1999,1,0,20,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+286,Eddy Mejía,ec ECU,"MF,DF",SD Aucas,Primera Division Ecuador,21,2000,4,2,181,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+287,Felipe Mejía,ec ECU,FW,Macará,Primera Division Ecuador,26,1995,11,5,444,4.9,1,0,1,0,1,1,2,0,0.20,0.00,0.20,0.00,0.00
+288,Marcos Mejía,ec ECU,"MF,DF",SD Aucas,Primera Division Ecuador,23,1998,12,5,485,5.4,0,2,2,0,0,0,2,0,0.00,0.37,0.37,0.00,0.37
+289,Marlon Mejía,ec ECU,DF,CS Emelec,Primera Division Ecuador,27,1994,13,13,"1,109",12.3,1,0,1,1,0,0,4,1,0.08,0.00,0.08,0.08,0.08
+290,Onofre Mejía,ec ECU,MF,Técnico Univ.,Primera Division Ecuador,35,1986,11,8,700,7.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+291,Edwin Méndez,ec ECU,MF,Técnico Univ.,Primera Division Ecuador,28,1993,7,2,181,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+292,Alex Mendoza,ec ECU,MF,Técnico Univ.,Primera Division Ecuador,22,1999,2,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+293,Víctor Mendoza,ec ECU,GK,Barcelona,Primera Division Ecuador,27,1994,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+294,Wilmer Meneses,ec ECU,DF,Delfín,Primera Division Ecuador,26,1995,5,5,449,5.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+295,Efrén Mera,ec ECU,"MF,FW",Deportivo Cuenca,Primera Division Ecuador,36,1985,17,7,616,6.8,1,2,3,1,0,0,2,0,0.15,0.29,0.44,0.15,0.44
+296,Francisco Mera,ec ECU,MF,Deportivo Cuenca,Primera Division Ecuador,29,1992,27,19,"1,721",19.1,1,1,2,1,0,0,6,0,0.05,0.05,0.10,0.05,0.10
+297,Kevin Mercado,ec ECU,MF,Delfín,Primera Division Ecuador,27,1995,11,3,348,3.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+298,Patrik Mercado,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,18,2003,4,2,156,1.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+299,Mero,ec ECU,GK,Deportivo Cuenca,Primera Division Ecuador,27,1994,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+300,Edinson Mero,ec ECU,"MF,FW",Delfín,Primera Division Ecuador,23,1998,25,8,885,9.8,2,1,3,2,0,0,5,1,0.20,0.10,0.31,0.20,0.31
+301,Edwin Mesa,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,23,1998,25,23,"2,007",22.3,0,2,2,0,0,0,8,1,0.00,0.09,0.09,0.00,0.09
+302,Miguel Micolta,ec ECU,GK,Gualaceo Sporting Club,Primera Division Ecuador,30,1992,4,3,281,3.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+303,Michael Mieles,ec ECU,"FW,MF",Delfín,Primera Division Ecuador,21,2000,13,9,612,6.8,4,0,4,4,0,0,2,0,0.59,0.00,0.59,0.59,0.59
+304,José Miguel Andrade,ec ECU,"FW,MF",Orense,Primera Division Ecuador,29,1993,24,13,"1,167",13.0,5,0,5,5,0,0,6,0,0.39,0.00,0.39,0.39,0.39
+305,Federico Millacet,uy URU,"MF,FW",Gualaceo Sporting Club,Primera Division Ecuador,30,1991,13,7,610,6.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+306,Angelo Mina,ec ECU,MF,Gualaceo Sporting Club,Primera Division Ecuador,22,1999,17,9,893,9.9,0,1,1,0,0,0,4,0,0.00,0.10,0.10,0.00,0.10
+307,Ariel Mina,ec ECU,DF,LDU de Quito,Primera Division Ecuador,18,2003,1,0,14,0.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+308,Arturo Mina,ec ECU,DF,Mushuc Runa,Primera Division Ecuador,31,1990,13,10,919,10.2,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+309,Byron Mina,ec ECU,"DF,MF",Técnico Univ.,Primera Division Ecuador,30,1991,3,3,229,2.5,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00
+310,Freddy Mina,ec ECU,"MF,FW",Macará,Primera Division Ecuador,23,1998,23,13,"1,169",13.0,1,1,2,1,0,0,2,0,0.08,0.08,0.15,0.08,0.15
+311,Garis Mina,ec ECU,DF,Independiente,Primera Division Ecuador,18,2003,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+312,Glendys Mina,ec ECU,"DF,MF",Club 9 de Octubre,Primera Division Ecuador,25,1996,17,13,"1,115",12.4,0,0,0,0,0,0,5,0,0.00,0.00,0.00,0.00,0.00
+313,Jeison Mina,ec ECU,DF,Barcelona,Primera Division Ecuador,20,2001,3,1,103,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+314,Jonnathan Mina,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,26,1995,19,14,"1,279",14.2,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+315,Luis Mina,co COL,FW,Macará,Primera Division Ecuador,28,1993,14,13,"1,183",13.1,7,2,9,6,1,1,5,0,0.53,0.15,0.68,0.46,0.61
+316,Richard Mina,ec ECU,DF,SD Aucas,Primera Division Ecuador,22,1999,24,24,"2,083",23.1,1,1,2,1,0,0,12,1,0.04,0.04,0.09,0.04,0.09
+317,Sixto Mina,ec ECU,"DF,MF",Deportivo Cuenca,Primera Division Ecuador,22,1999,9,6,497,5.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+318,Alan Minda,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,18,2003,11,5,508,5.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+319,Kevin Minda,ec ECU,MF,Univ Católica,Primera Division Ecuador,23,1998,28,27,"2,367",26.3,1,2,3,1,0,0,5,0,0.04,0.08,0.11,0.04,0.11
+320,Jordán Mohor,ec ECU,DF,SD Aucas,Primera Division Ecuador,21,2000,7,2,203,2.3,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00
+321,Harrison Mojica,co COL,"MF,FW",Club 9 de Octubre,Primera Division Ecuador,28,1993,4,3,224,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+322,Joel Molina,ec ECU,MF,Orense,Primera Division Ecuador,22,1999,5,0,91,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+323,Nixon Molina,ec ECU,MF,Barcelona,Primera Division Ecuador,28,1993,20,15,"1,255",13.9,1,0,1,1,0,1,4,0,0.07,0.00,0.07,0.07,0.07
+324,Tomás Molina,ar ARG,FW,LDU de Quito,Primera Division Ecuador,26,1995,27,21,"1,716",19.1,14,3,17,13,1,1,6,0,0.73,0.16,0.89,0.68,0.84
+325,José Monaga,ec ECU,"DF,MF",Mushuc Runa,Primera Division Ecuador,23,1998,21,17,"1,469",16.3,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+326,Carlos Monges,py PAR,FW,Cumbayá FC,Primera Division Ecuador,25,1996,27,15,"1,562",17.4,5,1,6,4,1,2,6,1,0.29,0.06,0.35,0.23,0.29
+327,Edson Montaño,ec ECU,FW,Orense,Primera Division Ecuador,30,1991,19,3,522,5.8,1,0,1,0,1,1,0,0,0.17,0.00,0.17,0.00,0.00
+328,Jean Montaño,ec ECU,"MF,DF",Guayaquil City,Primera Division Ecuador,23,1999,16,13,"1,008",11.2,0,0,0,0,0,0,6,0,0.00,0.00,0.00,0.00,0.00
+329,Marco Montaño,ec ECU,"DF,MF",Deportivo Cuenca,Primera Division Ecuador,29,1992,29,29,"2,390",26.6,1,0,1,1,0,0,8,0,0.04,0.00,0.04,0.04,0.04
+330,Jefferson Montero,ec ECU,"FW,MF",Club 9 de Octubre,Primera Division Ecuador,32,1989,9,3,340,3.8,0,1,1,0,0,0,0,1,0.00,0.26,0.26,0.00,0.26
+331,Fernando Mora,ec ECU,"MF,DF",Macará,Primera Division Ecuador,25,1996,16,8,849,9.4,0,1,1,0,0,0,2,2,0.00,0.11,0.11,0.00,0.11
+332,Walter Mora,ec ECU,"MF,FW",Mushuc Runa,Primera Division Ecuador,19,2002,5,2,162,1.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+333,Janpol Morales,ec ECU,"MF,FW",Macará,Primera Division Ecuador,23,1998,15,15,"1,157",12.9,0,1,1,0,0,0,4,0,0.00,0.08,0.08,0.00,0.08
+334,Janpol Morales,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,23,1998,13,13,"1,119",12.4,2,0,2,1,1,1,3,0,0.16,0.00,0.16,0.08,0.08
+335,Romey Morocho,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,23,1998,9,4,459,5.1,0,1,1,0,0,0,3,0,0.00,0.20,0.20,0.00,0.20
+336,Marco Mosquera,ec ECU,MF,Mushuc Runa,Primera Division Ecuador,37,1984,14,12,"1,107",12.3,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+337,Marco Mosquera,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,37,1984,10,9,822,9.1,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+338,Yuber Mosquera,co COL,DF,Univ Católica,Primera Division Ecuador,37,1984,24,23,"2,027",22.5,1,0,1,1,0,0,4,1,0.04,0.00,0.04,0.04,0.04
+339,Adolfo Muñoz,ec ECU,"MF,FW",LDU de Quito,Primera Division Ecuador,24,1997,11,9,685,7.6,0,1,1,0,0,0,0,0,0.00,0.13,0.13,0.00,0.13
+340,Adolfo Muñoz,ec ECU,FW,Guayaquil City,Primera Division Ecuador,24,1997,12,8,705,7.8,1,0,1,1,0,0,2,0,0.13,0.00,0.13,0.13,0.13
+341,Ronald Murillo,ec ECU,MF,SD Aucas,Primera Division Ecuador,21,2000,5,0,57,0.6,1,0,1,1,0,0,0,0,1.58,0.00,1.58,1.58,1.58
+342,Gilmar Napa,ec ECU,GK,Orense,Primera Division Ecuador,19,2003,2,1,166,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+343,Geovanny Nazareno,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,34,1988,21,17,"1,545",17.2,1,1,2,1,0,0,1,0,0.06,0.06,0.12,0.06,0.12
+344,Juan Nazareno,ec ECU,"MF,DF",Mushuc Runa,Primera Division Ecuador,23,1998,10,8,534,5.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+345,Brian Nieva,ar ARG,MF,Macará,Primera Division Ecuador,23,1998,4,1,104,1.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+346,Gustavo Nnachi,ec ECU,MF,LDU de Quito,Primera Division Ecuador,19,2002,9,3,300,3.3,0,1,1,0,0,0,0,0,0.00,0.30,0.30,0.00,0.30
+347,David Noboa,ec ECU,MF,Guayaquil City,Primera Division Ecuador,26,1995,17,1,339,3.8,0,1,1,0,0,0,1,0,0.00,0.27,0.27,0.00,0.27
+348,Allen Obando,ec ECU,FW,Barcelona,Primera Division Ecuador,15,2006,2,0,23,0.3,0,0,0,0,0,1,1,0,0.00,0.00,0.00,0.00,0.00
+349,César Obando,ec ECU,DF,Mushuc Runa,Primera Division Ecuador,25,1996,14,11,855,9.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+350,Marcos Olmedo,ec ECU,MF,Macará,Primera Division Ecuador,22,1999,21,20,"1,741",19.3,0,0,0,0,0,0,5,1,0.00,0.00,0.00,0.00,0.00
+351,Christian Oña,ec ECU,MF,Univ Católica,Primera Division Ecuador,29,1993,14,1,235,2.6,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00
+352,John Ontaneda,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,25,1996,29,28,"2,454",27.3,2,0,2,2,0,0,5,1,0.07,0.00,0.07,0.07,0.07
+353,Anderson Ordóñez,ec ECU,DF,Univ Católica,Primera Division Ecuador,28,1994,21,21,"1,858",20.6,3,0,3,3,0,0,5,0,0.15,0.00,0.15,0.15,0.15
+354,Joel Ordóñez,ec ECU,DF,Independiente,Primera Division Ecuador,17,2004,8,6,581,6.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+355,Roberto Ordoñez,ec ECU,FW,SD Aucas,Primera Division Ecuador,36,1985,14,10,763,8.5,4,2,6,4,0,0,7,0,0.47,0.24,0.71,0.47,0.71
+356,Jefferson Orejuela,ec ECU,MF,Guayaquil City,Primera Division Ecuador,28,1993,10,0,238,2.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+357,Iván Ortigoza,ar ARG,"FW,MF",Macará,Primera Division Ecuador,26,1995,14,9,869,9.7,1,1,2,1,0,0,4,0,0.10,0.10,0.21,0.10,0.21
+358,Carlos Ortíz,ec ECU,GK,Delfín,Primera Division Ecuador,29,1992,9,7,677,7.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+359,Kavier Ortiz,ec ECU,MF,SD Aucas,Primera Division Ecuador,19,2002,3,0,7,0.1,1,0,1,1,0,0,0,1,12.86,0.00,12.86,12.86,12.86
+360,Luis Ortíz,ec ECU,"DF,MF",Independiente,Primera Division Ecuador,22,2000,12,11,891,9.9,1,0,1,1,0,0,3,1,0.10,0.00,0.10,0.10,0.10
+361,Pedro Ortíz,ec ECU,GK,CS Emelec,Primera Division Ecuador,31,1990,28,28,"2,513",27.9,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+362,Steven Ortiz,ec ECU,MF,Orense,Primera Division Ecuador,21,2000,6,0,105,1.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+363,Edinson Oyola,ec ECU,FW,Gualaceo Sporting Club,Primera Division Ecuador,21,2000,1,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+364,Matías Oyola,ec ECU,MF,Guayaquil City,Primera Division Ecuador,39,1982,23,15,"1,312",14.6,0,1,1,0,0,0,3,1,0.00,0.07,0.07,0.00,0.07
+365,Pedro Pablo Velasco,ec ECU,DF,Barcelona,Primera Division Ecuador,28,1993,17,12,"1,174",13.0,1,1,2,1,0,0,3,0,0.08,0.08,0.15,0.08,0.15
+366,Wilman Pabón,ec ECU,GK,Mushuc Runa,Primera Division Ecuador,26,1995,26,26,"2,264",25.2,0,0,0,0,0,0,5,0,0.00,0.00,0.00,0.00,0.00
+367,Bruno Pachito,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,17,2004,2,2,107,1.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+368,Johan Padilla,ec ECU,GK,Macará,Primera Division Ecuador,29,1992,24,24,"2,090",23.2,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+369,Byron Palacios,ec ECU,FW,Técnico Univ.,Primera Division Ecuador,26,1995,14,5,598,6.6,4,1,5,2,2,2,1,0,0.60,0.15,0.75,0.30,0.45
+370,Byron Palacios,ec ECU,FW,CS Emelec,Primera Division Ecuador,26,1995,4,0,19,0.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+371,Luis Palma,py PAR,DF,Gualaceo Sporting Club,Primera Division Ecuador,27,1994,5,1,152,1.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+372,Joao Paredes,ec ECU,FW,Mushuc Runa,Primera Division Ecuador,25,1997,9,2,304,3.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+373,Joao Paredes,ec ECU,FW,Club 9 de Octubre,Primera Division Ecuador,25,1997,11,6,523,5.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+374,Teodoro Paredes,py PAR,DF,Cumbayá FC,Primera Division Ecuador,28,1993,20,16,"1,496",16.6,1,1,2,1,0,0,5,1,0.06,0.06,0.12,0.06,0.12
+375,Miguel Parrales,ec ECU,"FW,MF",Guayaquil City,Primera Division Ecuador,26,1995,28,28,"2,075",23.1,7,2,9,6,1,2,5,0,0.30,0.09,0.39,0.26,0.35
+376,Elvis Patta,ec ECU,"MF,DF",Técnico Univ.,Primera Division Ecuador,31,1990,28,26,"2,333",25.9,0,3,3,0,0,0,5,0,0.00,0.12,0.12,0.00,0.12
+377,Henry Patta,ec ECU,MF,Gualaceo Sporting Club,Primera Division Ecuador,35,1987,28,24,"2,079",23.1,4,2,6,2,2,2,3,0,0.17,0.09,0.26,0.09,0.17
+378,Cristian Pellerano,ar ARG,MF,Independiente,Primera Division Ecuador,39,1982,23,17,"1,394",15.5,0,1,1,0,0,0,6,1,0.00,0.06,0.06,0.00,0.06
+379,Brayan Peña,ec ECU,"MF,FW",Macará,Primera Division Ecuador,18,2003,5,3,236,2.6,1,0,1,1,0,0,0,0,0.38,0.00,0.38,0.38,0.38
+380,Bryan Peña,ec ECU,DF,Macará,Primera Division Ecuador,26,1995,1,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+381,Cristian Penilla,ec ECU,"MF,FW",Barcelona,Primera Division Ecuador,30,1991,23,3,558,6.2,2,1,3,1,1,1,2,0,0.32,0.16,0.48,0.16,0.32
+382,Kevin Peralta,ec ECU,DF,Macará,Primera Division Ecuador,24,1997,9,5,519,5.8,0,1,1,0,0,0,2,0,0.00,0.17,0.17,0.00,0.17
+383,Kevin Peralta,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,24,1997,10,10,773,8.6,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+384,Rodrigo Perea,ec ECU,GK,Mushuc Runa,Primera Division Ecuador,31,1990,5,4,436,4.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+385,Jonathan Perlaza,ec ECU,"MF,DF",Barcelona,Primera Division Ecuador,24,1997,29,24,"2,106",23.4,1,4,5,1,0,0,4,0,0.04,0.17,0.21,0.04,0.21
+386,Pedro Perlaza,ec ECU,"DF,MF",Independiente,Primera Division Ecuador,30,1991,12,9,698,7.8,0,1,1,0,0,0,4,0,0.00,0.13,0.13,0.00,0.13
+387,Pedro Perlaza,ec ECU,"MF,DF",SD Aucas,Primera Division Ecuador,30,1991,13,11,908,10.1,1,1,2,1,0,0,2,0,0.10,0.10,0.20,0.10,0.20
+388,Hernán Petryk,uy URU,DF,Delfín,Primera Division Ecuador,27,1994,14,10,971,10.8,0,1,1,0,0,0,0,0,0.00,0.09,0.09,0.00,0.09
+389,Ricardo Phillips,pa PAN,"MF,FW",Club 9 de Octubre,Primera Division Ecuador,20,2001,22,13,"1,260",14.0,1,1,2,1,0,1,5,0,0.07,0.07,0.14,0.07,0.14
+390,Hamilton Piedra,ec ECU,GK,Deportivo Cuenca,Primera Division Ecuador,28,1993,29,29,"2,610",29.0,0,0,0,0,0,0,6,0,0.00,0.00,0.00,0.00,0.00
+391,Bruno Piñatares,uy URU,MF,Barcelona,Primera Division Ecuador,31,1990,28,24,"2,098",23.3,0,0,0,0,0,0,9,0,0.00,0.00,0.00,0.00,0.00
+392,Xavier Pineda,ec ECU,MF,Guayaquil City,Primera Division Ecuador,22,1999,2,0,39,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+393,Jorge Pinos,ec ECU,GK,Club 9 de Octubre,Primera Division Ecuador,32,1989,17,16,"1,419",15.8,0,0,0,0,0,0,5,1,0.00,0.00,0.00,0.00,0.00
+394,Lucas Piovi,ar ARG,MF,LDU de Quito,Primera Division Ecuador,29,1992,25,25,"2,176",24.2,0,2,2,0,0,0,11,1,0.00,0.08,0.08,0.00,0.08
+395,Bruno Pittón,ar ARG,"DF,MF",CS Emelec,Primera Division Ecuador,28,1993,14,9,836,9.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+396,Joao Plata,ec ECU,MF,Delfín,Primera Division Ecuador,29,1992,7,2,160,1.8,0,0,0,0,0,1,0,1,0.00,0.00,0.00,0.00,0.00
+397,Stiven Plaza,ec ECU,FW,Independiente,Primera Division Ecuador,22,1999,3,0,50,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+398,Erick Plúas,ec ECU,MF,Orense,Primera Division Ecuador,19,2002,26,13,"1,335",14.8,0,2,2,0,0,0,4,0,0.00,0.13,0.13,0.00,0.13
+399,Segundo Portocarrero,ec ECU,"DF,MF",Orense,Primera Division Ecuador,25,1996,24,21,"1,615",17.9,0,1,1,0,0,0,8,2,0.00,0.06,0.06,0.00,0.06
+400,Adonis Preciado,ec ECU,"MF,FW",Barcelona,Primera Division Ecuador,24,1997,26,14,"1,309",14.5,1,2,3,1,0,0,3,0,0.07,0.14,0.21,0.07,0.21
+401,Jesús Preciado,ec ECU,MF,Gualaceo Sporting Club,Primera Division Ecuador,27,1994,25,24,"1,907",21.2,2,1,3,2,0,0,7,1,0.09,0.05,0.14,0.09,0.14
+402,Nicolás Previtali,ar ARG,FW,Independiente,Primera Division Ecuador,26,1995,6,3,239,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+403,Jorge Pucheta,ar ARG,GK,Cumbayá FC,Primera Division Ecuador,29,1992,15,15,"1,350",15.0,1,0,1,0,1,1,2,0,0.07,0.00,0.07,0.00,0.00
+404,Facundo Queiroz,uy URU,DF,Delfín,Primera Division Ecuador,23,1998,24,23,"2,022",22.5,1,0,1,1,0,0,6,1,0.04,0.00,0.04,0.04,0.04
+405,Darwin Quilumba,ec ECU,"DF,MF",Mushuc Runa,Primera Division Ecuador,33,1988,22,18,"1,766",19.6,2,0,2,2,0,0,5,1,0.10,0.00,0.10,0.10,0.10
+406,Marlon Quiñones,ec ECU,DF,Orense,Primera Division Ecuador,20,2001,24,23,"1,993",22.1,2,0,2,2,0,0,4,1,0.09,0.00,0.09,0.09,0.09
+407,Angel Quiñonez,ec ECU,"MF,FW",Guayaquil City,Primera Division Ecuador,25,1996,27,14,"1,442",16.0,4,3,7,4,0,0,3,0,0.25,0.19,0.44,0.25,0.44
+408,Bryan Quiñonez,ec ECU,MF,Orense,Primera Division Ecuador,18,2003,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+409,Henry Quiñónez,ec ECU,DF,Delfín,Primera Division Ecuador,28,1993,4,2,268,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+410,Jean Quiñonez,ec ECU,DF,LDU de Quito,Primera Division Ecuador,20,2001,3,1,92,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+411,Jean Quiñonez,ec ECU,FW,Guayaquil City,Primera Division Ecuador,20,2001,2,0,32,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+412,Jhonny Quiñónez,ec ECU,MF,SD Aucas,Primera Division Ecuador,23,1998,22,21,"1,761",19.6,2,2,4,1,1,1,4,0,0.10,0.10,0.20,0.05,0.15
+413,Joao Quiñonez,ec ECU,DF,Macará,Primera Division Ecuador,22,1999,4,3,280,3.1,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+414,Joao Quiñonez,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,22,1999,2,1,91,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+415,Joshué Quiñónez,ec ECU,DF,Barcelona,Primera Division Ecuador,21,2000,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+416,Leonel Quiñónez,ec ECU,DF,Barcelona,Primera Division Ecuador,28,1993,21,19,"1,574",17.5,1,4,5,1,0,0,6,1,0.06,0.23,0.29,0.06,0.29
+417,Orlín Quiñónez,ec ECU,DF,Club 9 de Octubre,Primera Division Ecuador,27,1994,4,4,345,3.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+418,Oscar Quiñonez,ec ECU,DF,Orense,Primera Division Ecuador,20,2001,25,23,"1,997",22.2,0,2,2,0,0,0,7,1,0.00,0.09,0.09,0.00,0.09
+419,Yerlin Quiñónez,ec ECU,DF,Deportivo Cuenca,Primera Division Ecuador,20,2001,2,0,19,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+420,Dennis Quintero,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,24,1997,15,15,"1,342",14.9,1,0,1,1,0,0,3,0,0.07,0.00,0.07,0.07,0.07
+421,Dennis Quintero,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,24,1997,4,2,153,1.7,1,0,1,1,0,0,1,0,0.59,0.00,0.59,0.59,0.59
+422,Joel Quintero,ec ECU,DF,CS Emelec,Primera Division Ecuador,23,1998,8,6,633,7.0,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+423,José Quintero,ec ECU,"DF,MF",LDU de Quito,Primera Division Ecuador,31,1990,23,18,"1,577",17.5,0,5,5,0,0,0,6,2,0.00,0.29,0.29,0.00,0.29
+424,Orlen Quintero,ec ECU,FW,Técnico Univ.,Primera Division Ecuador,31,1990,13,10,834,9.3,2,0,2,2,0,0,1,0,0.22,0.00,0.22,0.22,0.22
+425,Mauro Quiroga,ar ARG,FW,CS Emelec,Primera Division Ecuador,32,1989,24,12,"1,138",12.6,7,1,8,7,0,0,5,0,0.55,0.08,0.63,0.55,0.63
+426,Bryan Ramírez,ec ECU,DF,Cumbayá FC,Primera Division Ecuador,21,2000,17,12,"1,116",12.4,0,0,0,0,0,0,6,0,0.00,0.00,0.00,0.00,0.00
+427,Moisés Ramírez,ec ECU,GK,Independiente,Primera Division Ecuador,21,2000,28,28,"2,515",27.9,0,0,0,0,0,0,5,1,0.00,0.00,0.00,0.00,0.00
+428,Ramon,br BRA,MF,Guayaquil City,Primera Division Ecuador,23,1998,19,1,381,4.2,3,0,3,3,0,0,1,0,0.71,0.00,0.71,0.71,0.71
+429,Alex Rangel,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,19,2002,17,17,"1,365",15.2,0,0,0,0,0,0,4,1,0.00,0.00,0.00,0.00,0.00
+430,Edisson Recalde,ec ECU,GK,Club 9 de Octubre,Primera Division Ecuador,26,1996,4,3,332,3.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+431,Guillermo Rendón,ec ECU,"DF,MF",Barcelona,Primera Division Ecuador,19,2002,5,5,301,3.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+432,Rockson Renteria,ec ECU,DF,Univ Católica,Primera Division Ecuador,20,2001,7,5,525,5.8,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+433,Esteban Reyes,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,29,1992,5,1,119,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+434,Maikel Reyes,ec ECU,DF,Delfín,Primera Division Ecuador,19,2003,2,0,7,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+435,Jordan Rezabala,ec ECU,"MF,FW",Guayaquil City,Primera Division Ecuador,21,2000,25,13,"1,342",14.9,3,6,9,3,0,1,4,1,0.20,0.40,0.60,0.20,0.60
+436,José Riofrío,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,20,2001,3,0,39,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+437,Rodrigo Rivas Gonzalez,co COL,FW,Univ Católica,Primera Division Ecuador,24,1997,26,5,740,8.2,3,4,7,3,0,0,3,0,0.36,0.49,0.85,0.36,0.85
+438,Bryan Rivera,ec ECU,"DF,MF",Deportivo Cuenca,Primera Division Ecuador,24,1997,28,28,"2,501",27.8,0,2,2,0,0,0,6,0,0.00,0.07,0.07,0.00,0.07
+439,Kevin Rivera,ec ECU,MF,CS Emelec,Primera Division Ecuador,21,2000,1,0,9,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+440,Mario Rizotto,uy URU,MF,Técnico Univ.,Primera Division Ecuador,37,1984,12,11,878,9.8,0,0,0,0,0,0,4,0,0.00,0.00,0.00,0.00,0.00
+441,Alex Rodríguez,ec ECU,MF,Univ Católica,Primera Division Ecuador,18,2003,2,0,29,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+442,Arón Rodríguez,ec ECU,"FW,MF",Univ Católica,Primera Division Ecuador,22,1999,23,12,"1,153",12.8,7,1,8,7,0,0,3,0,0.55,0.08,0.62,0.55,0.62
+443,Arón Rodríguez,ec ECU,MF,Macará,Primera Division Ecuador,22,1999,2,2,84,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+444,Carlos Rodríguez,uy URU,DF,Barcelona,Primera Division Ecuador,31,1990,26,26,"2,340",26.0,2,0,2,2,0,0,1,0,0.08,0.00,0.08,0.08,0.08
+445,Enson Rodríguez,ve VEN,"MF,FW",Técnico Univ.,Primera Division Ecuador,32,1989,19,2,536,6.0,1,1,2,0,1,1,5,0,0.17,0.17,0.34,0.00,0.17
+446,Facundo Rodríguez,uy URU,"FW,MF",Macará,Primera Division Ecuador,26,1995,13,6,505,5.6,2,1,3,0,2,3,2,0,0.36,0.18,0.53,0.00,0.18
+447,Jackson Rodríguez,ec ECU,DF,CS Emelec,Primera Division Ecuador,23,1998,18,18,"1,450",16.1,0,2,2,0,0,0,4,0,0.00,0.12,0.12,0.00,0.12
+448,Jhon Rodríguez,ec ECU,MF,Delfín,Primera Division Ecuador,25,1996,6,4,363,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+449,Sebastián Rodríguez,uy URU,MF,CS Emelec,Primera Division Ecuador,29,1992,27,27,"2,254",25.0,9,5,14,2,7,7,10,0,0.36,0.20,0.56,0.08,0.28
+450,Joao Rojas,ec ECU,"MF,FW",Orense,Primera Division Ecuador,32,1989,20,15,"1,307",14.5,2,2,4,2,0,0,2,0,0.14,0.14,0.28,0.14,0.28
+451,Clavijo Romero,ec ECU,MF,Univ Católica,Primera Division Ecuador,21,2000,25,6,795,8.8,0,1,1,0,0,0,3,0,0.00,0.11,0.11,0.00,0.11
+452,Daykol Romero,ec ECU,"MF,FW",LDU de Quito,Primera Division Ecuador,20,2001,10,4,330,3.7,0,1,1,0,0,0,1,0,0.00,0.27,0.27,0.00,0.27
+453,Luis Romero Véliz,ec ECU,DF,SD Aucas,Primera Division Ecuador,37,1984,17,12,"1,089",12.1,0,0,0,0,0,0,8,0,0.00,0.00,0.00,0.00,0.00
+454,Zaid Romero,ar ARG,DF,LDU de Quito,Primera Division Ecuador,22,1999,27,26,"2,198",24.4,0,0,0,0,0,0,6,1,0.00,0.00,0.00,0.00,0.00
+455,Oscar Sainz,ar ARG,DF,Técnico Univ.,Primera Division Ecuador,30,1992,7,7,546,6.1,0,0,0,0,0,0,3,2,0.00,0.00,0.00,0.00,0.00
+456,Dilan Saltos,ec ECU,FW,Club 9 de Octubre,Primera Division Ecuador,18,2003,2,0,26,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+457,Kevin Sambonino,ec ECU,MF,Guayaquil City,Primera Division Ecuador,21,2000,28,19,"1,651",18.3,3,1,4,3,0,0,7,0,0.16,0.05,0.22,0.16,0.22
+458,Bismark Sánchez,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,22,2000,1,0,27,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+459,Alexis Santacruz,ec ECU,DF,Técnico Univ.,Primera Division Ecuador,34,1987,12,11,991,11.0,1,0,1,1,0,0,5,0,0.09,0.00,0.09,0.09,0.09
+460,Jhon Santacruz,co COL,FW,Delfín,Primera Division Ecuador,25,1996,1,0,22,0.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+461,Jhon Santacruz,co COL,FW,Mushuc Runa,Primera Division Ecuador,25,1996,4,0,35,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+462,Richard Schunke,ar ARG,DF,Independiente,Primera Division Ecuador,30,1991,26,23,"2,147",23.9,0,2,2,0,0,0,7,0,0.00,0.08,0.08,0.00,0.08
+463,Santiago Scotto,uy URU,MF,LDU de Quito,Primera Division Ecuador,24,1997,4,2,167,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+464,Luis Segovia,ec ECU,DF,Independiente,Primera Division Ecuador,24,1997,25,24,"2,141",23.8,1,1,2,1,0,0,9,0,0.04,0.04,0.08,0.04,0.08
+465,Daniel Segura,ec ECU,"MF,FW",SD Aucas,Primera Division Ecuador,22,1999,13,2,292,3.2,1,0,1,1,0,0,0,0,0.31,0.00,0.31,0.31,0.31
+466,Cristian Sención,uy URU,MF,Gualaceo Sporting Club,Primera Division Ecuador,26,1996,3,0,61,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+467,Thiago Serpa,br BRA,MF,Técnico Univ.,Primera Division Ecuador,22,1999,8,1,243,2.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+468,Nicolás Silva,ar ARG,"MF,FW",SD Aucas,Primera Division Ecuador,32,1990,22,13,"1,107",12.3,0,1,1,0,0,0,1,0,0.00,0.08,0.08,0.00,0.08
+469,Rolando Silva,ec ECU,GK,Orense,Primera Division Ecuador,26,1995,29,29,"2,525",28.1,0,0,0,0,0,0,5,1,0.00,0.00,0.00,0.00,0.00
+470,Cristhian Solano,ec ECU,MF,Orense,Primera Division Ecuador,22,1999,8,0,156,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+471,Junior Sornoza,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,28,1994,28,20,"1,777",19.7,7,2,9,4,3,4,6,0,0.35,0.10,0.46,0.20,0.30
+472,Luca Sosa,ar ARG,DF,Barcelona,Primera Division Ecuador,27,1994,25,25,"2,216",24.6,0,2,2,0,0,0,3,0,0.00,0.08,0.08,0.00,0.08
+473,Alfredo Stephens,pa PAN,FW,Club 9 de Octubre,Primera Division Ecuador,27,1994,12,7,701,7.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+474,Darwin Suárez,ec ECU,DF,Cumbayá FC,Primera Division Ecuador,27,1995,29,29,"2,374",26.4,0,3,3,0,0,0,10,1,0.00,0.11,0.11,0.00,0.11
+475,Rommel Tapia,ec ECU,"MF,FW",Cumbayá FC,Primera Division Ecuador,29,1992,16,12,880,9.8,2,2,4,2,0,0,0,0,0.20,0.20,0.41,0.20,0.41
+476,Stiven Tapiero,co COL,MF,Técnico Univ.,Primera Division Ecuador,30,1991,25,24,"2,204",24.5,5,0,5,2,3,3,12,1,0.20,0.00,0.20,0.08,0.08
+477,César Tejena,ec ECU,MF,Delfín,Primera Division Ecuador,25,1996,2,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+478,Robert Toloza,ec ECU,GK,Gualaceo Sporting Club,Primera Division Ecuador,27,1994,1,0,69,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+479,Darwin Torres,uy URU,DF,Club 9 de Octubre,Primera Division Ecuador,30,1991,21,20,"1,816",20.2,1,0,1,1,0,0,6,1,0.05,0.00,0.05,0.05,0.05
+480,Christopher Tutalchá,ec ECU,"MF,DF",Técnico Univ.,Primera Division Ecuador,26,1995,15,6,623,6.9,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00
+481,Jonny Uchuari,ec ECU,MF,Mushuc Runa,Primera Division Ecuador,28,1994,10,6,514,5.7,1,3,4,1,0,0,4,1,0.18,0.53,0.70,0.18,0.70
+482,Andrés Ulloa,ec ECU,DF,Gualaceo Sporting Club,Primera Division Ecuador,29,1992,1,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+483,Daniel Uquillas,ec ECU,"FW,MF",Cumbayá FC,Primera Division Ecuador,23,1999,18,7,565,6.3,1,0,1,1,0,0,1,0,0.16,0.00,0.16,0.16,0.16
+484,Mayckel Uriarte,ec ECU,DF,Deportivo Cuenca,Primera Division Ecuador,22,1999,3,1,92,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+485,Lenín Usca,ec ECU,GK,Club 9 de Octubre,Primera Division Ecuador,22,2000,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+486,Anthony Valencia,ec ECU,MF,Independiente,Primera Division Ecuador,18,2003,2,0,26,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+487,Beder Valencia,ec ECU,GK,Técnico Univ.,Primera Division Ecuador,26,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+488,Edwin Valencia,ec ECU,MF,Barcelona,Primera Division Ecuador,19,2002,3,2,120,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+489,Jorge Valencia,ec ECU,FW,Macará,Primera Division Ecuador,25,1996,20,4,479,5.3,2,1,3,2,0,0,1,0,0.38,0.19,0.56,0.38,0.56
+490,Maikel Valencia,ec ECU,MF,Cumbayá FC,Primera Division Ecuador,21,2000,12,10,834,9.3,0,1,1,0,0,0,2,0,0.00,0.11,0.11,0.00,0.11
+491,Tito Valencia,ec ECU,DF,Barcelona,Primera Division Ecuador,31,1991,10,4,379,4.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+492,Gonzalo Valle,ec ECU,GK,Guayaquil City,Primera Division Ecuador,25,1996,29,29,"2,609",29.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+493,Jean Carlos Humanante Vargas,ec ECU,"MF,DF",Guayaquil City,Primera Division Ecuador,25,1996,28,26,"2,250",25.0,1,1,2,1,0,0,5,1,0.04,0.04,0.08,0.04,0.08
+494,William Vargas,ec ECU,"MF,FW",Independiente,Primera Division Ecuador,24,1997,19,10,946,10.5,0,1,1,0,0,0,1,0,0.00,0.10,0.10,0.00,0.10
+495,Edison Vega,ec ECU,MF,SD Aucas,Primera Division Ecuador,31,1990,23,14,"1,198",13.3,0,0,0,0,0,0,5,0,0.00,0.00,0.00,0.00,0.00
+496,Gaspar Vega,ar ARG,MF,Mushuc Runa,Primera Division Ecuador,29,1992,7,4,307,3.4,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+497,Andy Velasco,ec ECU,DF,Independiente,Primera Division Ecuador,25,1996,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+498,Elvis Velasco,ec ECU,"MF,DF",Mushuc Runa,Primera Division Ecuador,22,1999,16,7,715,7.9,1,0,1,1,0,0,2,0,0.13,0.00,0.13,0.13,0.13
+499,Charles Vélez,ec ECU,MF,Delfín,Primera Division Ecuador,29,1992,27,21,"1,938",21.5,2,1,3,2,0,0,7,0,0.09,0.05,0.14,0.09,0.14
+500,Dixon Vera,ec ECU,"MF,FW",CS Emelec,Primera Division Ecuador,18,2003,13,3,408,4.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+501,José Verdún,py PAR,FW,Mushuc Runa,Primera Division Ecuador,29,1992,12,5,426,4.7,0,1,1,0,0,0,0,0,0.00,0.21,0.21,0.00,0.21
+502,Joaquín Vergés,uy URU,"MF,FW",Gualaceo Sporting Club,Primera Division Ecuador,29,1992,15,13,"1,122",12.5,9,2,11,8,1,1,3,0,0.72,0.16,0.88,0.64,0.80
+503,Joaquín Vergés,uy URU,"MF,FW",Club 9 de Octubre,Primera Division Ecuador,29,1992,11,6,547,6.1,1,0,1,1,0,0,2,0,0.16,0.00,0.16,0.16,0.16
+504,Jefferson Vernaza,ec ECU,FW,Deportivo Cuenca,Primera Division Ecuador,20,2001,21,10,849,9.4,2,0,2,2,0,0,1,0,0.21,0.00,0.21,0.21,0.21
+505,Wilson Vernaza,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,19,2002,3,0,63,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+506,Brando Villacis,ec ECU,DF,Macará,Primera Division Ecuador,23,1998,6,4,343,3.8,0,0,0,0,0,0,3,1,0.00,0.00,0.00,0.00,0.00
+507,Jonathan Villafuerte,ec ECU,GK,Macará,Primera Division Ecuador,22,1999,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+508,Leonardo Villagra,py PAR,FW,Orense,Primera Division Ecuador,31,1990,29,24,"2,099",23.3,10,2,12,7,3,6,3,0,0.43,0.09,0.51,0.30,0.39
+509,Hermes Villalba,py PAR,DF,Mushuc Runa,Primera Division Ecuador,30,1991,24,22,"1,941",21.6,1,0,1,1,0,0,3,0,0.05,0.00,0.05,0.05,0.05
+510,Julio Villalba,py PAR,"FW,MF",Guayaquil City,Primera Division Ecuador,23,1998,13,10,604,6.7,0,1,1,0,0,1,2,0,0.00,0.15,0.15,0.00,0.15
+511,Alejandro Villalva,ec ECU,"FW,MF",Técnico Univ.,Primera Division Ecuador,29,1992,17,12,"1,016",11.3,1,1,2,1,0,0,3,0,0.09,0.09,0.18,0.09,0.18
+512,Janus Vivar,ec ECU,MF,Univ Católica,Primera Division Ecuador,23,1998,6,4,267,3.0,0,1,1,0,0,0,1,0,0.00,0.34,0.34,0.00,0.34
+513,Erik Viveros,ec ECU,GK,Cumbayá FC,Primera Division Ecuador,26,1996,10,10,900,10.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+514,Newton Williams,pa PAN,FW,Club 9 de Octubre,Primera Division Ecuador,21,2001,10,7,610,6.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00
+515,Bryan Wittle,ec ECU,MF,CS Emelec,Primera Division Ecuador,21,2000,5,0,64,0.7,1,0,1,1,0,0,0,0,1.41,0.00,1.41,1.41,1.41
+516,Renni Xaramilo,ec ECU,MF,Club 9 de Octubre,Primera Division Ecuador,23,1998,27,21,"1,760",19.6,3,1,4,3,0,0,5,0,0.15,0.05,0.20,0.15,0.20
+517,Leonardo Yánez,0,MF,Barcelona,Primera Division Ecuador,0,0,6,3,245,2.7,0,1,1,0,0,0,1,0,0.00,0.37,0.37,0.00,0.37
+518,Leandro Yepez,ec ECU,FW,Cumbayá FC,Primera Division Ecuador,29,1992,12,4,339,3.8,1,0,1,1,0,0,0,0,0.27,0.00,0.27,0.27,0.27
+519,Arnaldo Zambrano,ec ECU,MF,Mushuc Runa,Primera Division Ecuador,20,2001,12,8,744,8.3,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00
+520,Iván Zambrano,ec ECU,MF,Macará,Primera Division Ecuador,24,1997,15,6,576,6.4,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00
+521,Mateo Zambrano,ec ECU,FW,Deportivo Cuenca,Primera Division Ecuador,23,1998,25,11,"1,184",13.2,2,0,2,2,0,0,5,1,0.15,0.00,0.15,0.15,0.15
+522,Óscar Zambrano,ec ECU,MF,LDU de Quito,Primera Division Ecuador,17,2004,13,11,943,10.5,1,0,1,1,0,0,1,0,0.10,0.00,0.10,0.10,0.10
+523,Rody Zambrano,ec ECU,"DF,MF",Mushuc Runa,Primera Division Ecuador,28,1993,23,16,"1,501",16.7,1,0,1,1,0,0,7,0,0.06,0.00,0.06,0.06,0.06
+524,Santiago Zamora,ec ECU,MF,Univ Católica,Primera Division Ecuador,20,2001,11,7,520,5.8,1,1,2,1,0,0,3,1,0.17,0.17,0.35,0.17,0.35
+525,Alexis Zapata,co COL,"MF,FW",CS Emelec,Primera Division Ecuador,26,1995,23,16,"1,332",14.8,5,1,6,5,0,0,1,0,0.34,0.07,0.41,0.34,0.41
+526,Adán Zaragoza,mx MEX,"MF,FW",Cumbayá FC,Primera Division Ecuador,24,1997,13,9,706,7.8,1,1,2,1,0,0,0,0,0.13,0.13,0.25,0.13,0.25
